@@ -8,36 +8,43 @@
 
 ## 📁 Project Structure
 
-├── data/ # Raw datasets from the Kaggle competition
-│ ├── holidays_events.csv
-│ ├── oil.csv
-│ ├── sample_submission.csv
-│ ├── stores.csv
-│ ├── test.csv
-│ ├── train.csv
-│ └── transactions.csv
-│
-└── notebook/
-├── grocery_notebook.ipynb # Main notebook: EDA + Model + Predictions
-├── requirements.txt # Libraries needed to reproduce the work
-├── submission_for_kaggle.csv # Final model predictions for submission
-│
-└── EDA_plots/ # Visual insights generated during EDA
-├── Average_Onpromotion_by_DayOfWeek.png
-├── Average_Onpromotion_by_Family.png
-├── Average_Onpromotion_by_Month.png
-├── Average_Onpromotion_By_Store_and_Family.png
-├── Average_Onpromotion_by_Store_nbr.png
-├── Average_Onpromotion_by_Year.png
-├── Average_Sales_by_Day_Of_Week.png
-├── Average_Sales_by_Family.png
-├── Average_Sales_by_Month.png
-├── Average_Sales_By_Store_and_Family.png
-├── Average_Sales_by_Store_nbr.png
-├── Average_Sales_by_Year.png
-├── Daily_Average_Onpromotion.png
-├── Daily_Average_Sales.png
-└── Stores_Per_Product_Family.png
+### 🗃️ Data
+Raw datasets from the Kaggle competition:
+- holidays_events.csv
+- oil.csv
+- sample_submission.csv
+- stores.csv
+- test.csv
+- train.csv
+- transactions.csv
+
+### 📓 Notebook
+Main analysis and modeling work:
+- **grocery_notebook.ipynb** → Exploratory Data Analysis (EDA), model building, and predictions  
+- **requirements.txt** → List of Python dependencies  
+- **submission_for_kaggle.csv** → Final model predictions submitted to Kaggle  
+
+---
+
+### 📊 EDA Plots
+Visual insights generated during EDA:
+- Average_Onpromotion_by_DayOfWeek.png  
+- Average_Onpromotion_by_Family.png
+- Average_Onpromotion_by_Month.png
+- Average_Onpromotion_By_Store_and_Family.png 
+- Average_Onpromotion_by_Store_nbr.png 
+- Average_Onpromotion_by_Year.png  
+- Average_Sales_by_Day_Of_Week.png  
+- Average_Sales_by_Family.png
+- Average_Sales_by_Month.png  
+- Average_Sales_By_Store_and_Family.png  
+- Average_Sales_by_Store_nbr.png  
+- Average_Sales_by_Year.png
+- Daily_Average_Onpromotion.png  
+- Daily_Average_Sales.png  
+- Stores_Per_Product_Family.png
+
+---
 
 
 ---
@@ -47,7 +54,7 @@
 This project aims to **predict daily sales** for each store and product family using multi-dimensional time series data.  
 It combines **exploratory data analysis (EDA)**, **feature engineering**, and **machine learning models** (mainly tree-based regressors like XGBoost or LightGBM).
 
-The key steps performed in the notebook `grocery_notebook.ipynb` are as follows:
+The key steps performed in the notebook "grocery_notebook.ipynb" are as follows:
 
 ---
 
